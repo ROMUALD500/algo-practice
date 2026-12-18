@@ -45,16 +45,73 @@ import sys
 # print(a)
 
 
-class Node:
-    def __init__(self, value):
-        self.value = value
-        self.next = None
+# class Node:
+#     def __init__(self, value):
+#         self.value = value
+#         self.next = None
 
 
-class Personne():
-    def hello(self):
-        print("Hello !")
+# n1 = Node(10)
+# n2 = Node(20)
+# n3 = Node(30)
+# n1.next = n2
+# n2.next = n3
 
 
-p1 = Personne()
-p1.hello()
+# # currentnode = n1
+
+# # while currentnode.next is not None:
+# #     print(currentnode.value)
+# #     currentnode = currentnode.next
+
+# # print(currentnode.value)
+
+# # stack =  []
+# # stack.append(10)
+# # stack.append(20)
+# # stack.append(30)
+
+# # print(stack)
+# # print(stack.pop())
+
+
+
+
+# def isSyntaxCorrect(text):
+
+#     pairs = {
+#         ")" : "(",
+#         "]" : "[",
+#         "}" : "{"
+#     }
+
+#     stack = []
+
+#     for char in text:
+#         if char in "([{":
+#             stack.append(char)
+#         elif char in ")]}" :
+#             if not stack or pairs[char] != stack.pop():
+#                 return False
+
+#     return len(stack == 0)
+
+
+# text = "[( { } ) ]"
+
+# if isSyntaxCorrect(text):
+#     print("The syntaxe is correct ! ")
+# else:
+#     print("The syntaxe has an error !")
+
+
+from collections import deque
+
+queu = deque()
+queu.append(2)
+queu.append(5)
+queu.append(10)
+queu.append(3)
+
+print(queu.popleft())
+print(queu)
