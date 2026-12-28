@@ -105,13 +105,17 @@ import sys
 #     print("The syntaxe has an error !")
 
 
-from collections import deque
+# from collections import deque
 
-queu = deque()
-queu.append(2)
-queu.append(5)
-queu.append(10)
-queu.append(3)
+# queu = deque()
+# queu.append(2)
+# queu.append(5)
+# queu.append(10)
+# queu.append(3)
 
-print(queu.popleft())
-print(queu)
+# print(queu.popleft())
+# print(queu)
+
+
+# ==== Hash Table ====
+
